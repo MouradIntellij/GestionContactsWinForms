@@ -26,8 +26,12 @@
         ///  Required method for Designer support - do not modify
         ///  the contents of this method with the code editor.
         /// </summary>
+        ///
+        private System.Windows.Forms.Button btnEnregistrer;
+        private System.Windows.Forms.Button btnAnnuler;
         private void InitializeComponent()
         {
+
             dgvContacts = new DataGridView();
             btnAjouter = new Button();
             btnModifier = new Button();
@@ -54,6 +58,7 @@
             btnAjouter.TabIndex = 1;
             btnAjouter.Text = "Ajouter contact";
             btnAjouter.UseVisualStyleBackColor = false;
+            btnAjouter.Click += btnAjouter_Click;
             // 
             // btnModifier
             // 
@@ -64,6 +69,7 @@
             btnModifier.TabIndex = 1;
             btnModifier.Text = "Modifier contact";
             btnModifier.UseVisualStyleBackColor = false;
+            btnModifier.Click += btnModifier_Click;
             // 
             // btnSupprimer
             // 
@@ -74,6 +80,7 @@
             btnSupprimer.TabIndex = 1;
             btnSupprimer.Text = "Supprimer contact";
             btnSupprimer.UseVisualStyleBackColor = false;
+            btnSupprimer.Click += btnSupprimer_Click;
             // 
             // MainForm
             // 
@@ -88,6 +95,8 @@
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)dgvContacts).EndInit();
             ResumeLayout(false);
+
+
         }
 
         #endregion

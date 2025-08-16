@@ -91,5 +91,7 @@ namespace GestionContactsWinForms
             dgvContacts.DataSource = null;
             dgvContacts.DataSource = contacts;
         }
+
+        
     }
 }
